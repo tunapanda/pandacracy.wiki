@@ -25,7 +25,7 @@ Pro skills:
 
 #### Storing notes digitally
 
-Tunapanda's official cross-platform note-taking tool is [Simplenote](https://simplenote.com/), created by Automattic (the makers of Wordpress).
+Tunapanda's official FOSS cross-platform note-taking tool is [Simplenote](https://simplenote.com/), created by Automattic (the makers of Wordpress).
 
 Simplenote has great UX/UI design and:
 - Is easy to learn and cross-platform (including native Linux, Android, iOS, OSX, Windows apps for offline usage and a web version).
