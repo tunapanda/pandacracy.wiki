@@ -12,7 +12,30 @@
 
 ### Getting Things Done
 
-You need to know how to organize your work. To organize your work, you have to first organize the information in the world around you. This includes the tabs and favorites in your browser (we currently default to Chrome). 
+You need to know how to organize your work. To organize your work, you have to first organize the information in the world around you. This includes the tabs and favorites in your browser (we currently default to Chrome).
+
+#### Taking notes
+
+Note-taking is a skill that can be developed. We recommend keeping a notebook with you at all times and using it during meetings. Taking notes electronically can be distracting for you (especially if your phone/tablet/computer has too many push notifications enabled) and distracting for others. Communicate respect for the other attendee(s) by paying attention and taking notes on paper.
+
+Pro skills: 
+- Color-code your notes.
+- Take notes graphically.
+- Mindmap.
+
+#### Storing notes digitally
+
+Tunapanda's official cross-platform note-taking tool is [Simplenote](https://simplenote.com/), created by Automattic (the makers of Wordpress).
+
+Simplenote has great UX/UI design and:
+- Is easy to learn and cross-platform (including native Linux, Android, iOS, OSX, Windows apps for offline usage and a web version).
+- Allows free cloud storage.
+- Makes it easy to share notes with others.
+- Syncs across all your devices.
+- Makes sorting easy with tags.
+- Allows you to backup your notes to Dropbox (and thus access them from other apps).
+
+Try it out! To help you remember your written notes, get in the habit of digitizing yesterday's notes at the beginning of each day. Or maybe end your day by digitizing today's notes. Try out different systems and see what works best for you.
 
 ## Skills & tools
 
@@ -42,6 +65,10 @@ In pandacracy, there are two types of decision-making meeting:
 
 #### Presentations
 
+Presentation-giving is an important skill. Good presenters are able to spread information and convince people of ideas.
+
+#### Liberating structures
+
 
 
 ### Email
@@ -50,7 +77,21 @@ Written communication is an art.
 
 ### Git
 
-You need to learn GitHub, even if you aren't planning on being a software developer. Tunapanda Institute is committed to creating open source tools and open 
+You need to learn GitHub, even if you aren't planning on being a software developer.
+
+#### Markdown
+
+Markdown is a way to style text on the web. It's technically a markup language and has widespread applications outside of GitHub. However, learning it can be confusing as there are many "flavors" of markdown. We recommend that you focus on learning GitHub markdown first. Start with [this introductory guide called "mastering markdown"](https://guides.github.com/features/mastering-markdown/) and [a cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) to help you as you practice.
+
+To learn, you could:
+- Create your own personal wiki.
+- Develop swagpaths to teach others (and share the links).
+- Help some trainees (or your friends) learn.
+- Facilitate (or co-facilitate) a Markdown workshop.
+
+#### Issues
+
+GitHub Issues is a great way of tracking to-dos. Like most systems, however, it only works if people work it. (Or, as a Tunapanda-favorite Maya Angelou quote goes: "Nothing will work unless you do.")
 
 ## Attitudes
 
