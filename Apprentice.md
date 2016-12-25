@@ -33,8 +33,8 @@ Meetings need to be:
 - Well-facilitated so they can maintain energy and focus.
 
 In general, there are two broad categories of meeting:  
-1. **Informational.** To gather or disseminate information. These can be attended by a large number of people.  
-2. **Decision-making.** These should be attended by the fewest possible people. Lower numbers of attendees mean that decisions can be made faster and fewer people will be bored. ***Bored-looking/acting people kill the energy of rooms. Try to never look bored, even if you are bored. It signals unprofessionalism.*** Where possible, all stakeholders should be invited to these meetings. Failing to invite people can be offensive and can lead to decisions being made that are not supported, and are thus a waste of time.  
+1.  **Informational.** To gather or disseminate information. These can be attended by a large number of people.  
+2.  **Decision-making.** These should be attended by the fewest possible people. Lower numbers of attendees mean that decisions can be made faster and fewer people will be bored. ***Bored-looking/acting people kill the energy of rooms. Try to never look bored, even if you are bored. It signals unprofessionalism.*** Where possible, all stakeholders should be invited to these meetings. Failing to invite people can be offensive and can lead to decisions being made that are not supported, and are thus a waste of time.  
 
 In pandacracy, there are two types of decision-making meeting:  
 1. **Tactical meetings.** These help answer the question: how do we achieve our mandate?  
@@ -58,7 +58,11 @@ You need to learn GitHub, even if you aren't planning on being a software develo
 
 Recall: the Swahili root "panda" refers to growth. For example, one meaning of "tunapanda" is "we are growing". The word "kupanda" means "to grow".
 
-Our system is called pandacracy, in part, as a tribute to Carol Dweck's work on the importance growth mindsets instead of fixed mindsets. Her book on the subject, [Mindset](https://www.amazon.com/dp/B000FCKPHG/ref=dp-kindle-redirect?_encoding=UTF8&btkr=1), is available in the Tunapanda library and is recommended reading for all apprentices.
+Our system is called pandacracy, in part, as a tribute to Professor Carol Dweck's work on the importance growth mindsets instead of fixed mindsets. Her book on the subject, [Mindset](https://www.amazon.com/dp/B000FCKPHG/ref=dp-kindle-redirect?_encoding=UTF8&btkr=1), is available in the Tunapanda library and is recommended reading for all apprentices.
+
+You learned a bit about growth mindset as a trainee -- if not, try to find some growth mindset workshops to attend. After getting the basics, there's a lot more to learn. You can start by reading some recent thoughts by Professor Dweck and/or [this overview article](https://www.brainpickings.org/2014/01/29/carol-dweck-mindset/) while studying this diagram:
+
+![Growth Mindset Diagram](https://i2.wp.com/www.brainpickings.org/wp-content/uploads/2012/04/taschen_informationgraphics10.jpg?w=500&ssl=1)
 
 #### Internally
 
