@@ -4,9 +4,16 @@ A trainee is someone with the desire to develop themselves by learning tech, des
 
 ## Knowledge
 
-
-
+### Open Source
 What are open source tools and OERs?
+
+### Tech History
+
+> *"If you know your history  
+> Then you would know where you're coming from  
+> And you wouldn't have to ask me
+> Who the heck do I think I am"*  
+> Bob Marley, 'Buffalo Soldier'
 
 History of various technologies:
 - Communications (writing, papyrus, printing, telephone, internet)
