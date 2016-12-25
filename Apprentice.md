@@ -18,7 +18,7 @@
 
 Recall: the Swahili root "panda" refers to growth. For example, one meaning of "tunapanda" is "we are growing". The word "kupanda" means "to grow".
 
-Our system is called pandacracy, in part, as a tribute to Carol Dweck's work on the importance growth mindsets instead of fixed mindsets. Her book on the subject, [Mindset](https://www.amazon.com/dp/B000FCKPHG/ref=dp-kindle-redirect?_encoding=UTF8&btkr=1) is available in the Tunapanda library and is recommended reading for all apprentices.
+Our system is called pandacracy, in part, as a tribute to Carol Dweck's work on the importance growth mindsets instead of fixed mindsets. Her book on the subject, [Mindset](https://www.amazon.com/dp/B000FCKPHG/ref=dp-kindle-redirect?_encoding=UTF8&btkr=1), is available in the Tunapanda library and is recommended reading for all apprentices.
 
 #### Internally
 
