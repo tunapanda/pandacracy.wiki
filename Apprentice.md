@@ -60,7 +60,7 @@ Recall: the Swahili root "panda" refers to growth. For example, one meaning of "
 
 Our system is called pandacracy, in part, as a tribute to Professor Carol Dweck's work on the importance growth mindsets instead of fixed mindsets. Her book on the subject, [Mindset](https://www.amazon.com/dp/B000FCKPHG/ref=dp-kindle-redirect?_encoding=UTF8&btkr=1), is available in the Tunapanda library and is recommended reading for all apprentices.
 
-You learned a bit about growth mindset as a trainee -- if not, try to find some growth mindset workshops to attend. After getting the basics, there's a lot more to learn. You can start by reading some recent thoughts by Professor Dweck and/or [this overview article](https://www.brainpickings.org/2014/01/29/carol-dweck-mindset/) while studying this diagram:
+You learned a bit about growth mindset as a trainee -- if not, try to find some growth mindset workshops to attend. After getting the basics, there's a lot more to learn. You can start by reading [some recent thoughts by Professor Dweck](http://www.edweek.org/ew/articles/2015/09/23/carol-dweck-revisits-the-growth-mindset.html) and/or [this overview article](https://www.brainpickings.org/2014/01/29/carol-dweck-mindset/) while studying this diagram:
 
 ![Growth Mindset Diagram](https://i2.wp.com/www.brainpickings.org/wp-content/uploads/2012/04/taschen_informationgraphics10.jpg?w=500&ssl=1)
 
