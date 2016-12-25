@@ -10,7 +10,47 @@
 
 ## Knowledge
 
+### Getting Things Done
+
+You need to know how to organize your work. To organize your work, you have to first organize the information in the world around you. This includes the tabs and favorites in your browser (we currently default to Chrome). 
+
 ## Skills & tools
+
+We try, wherever possible, to use **open source software (FOSS)** and **open educational resources (OERs)** to minimize barriers to the widespread adoption of pandacracy. However, in some cases, the proprietary options (e.g. Gmail) are just so much easier to use and so much better developed that we use them... for now...
+
+We also default to **cross-platform tools** that will run on Android, Linux, Windows, iOS, OSX, etc.
+
+Because so many people around the world are constrained to use less powerful hardware and software, we also default to **lightweight tools** that are designed for offline use.
+
+Our preferred collection of tools is still improving and we welcome any recommendations!
+
+### In-person
+
+#### Meetings
+
+Meetings need to be:
+- Well-organized so that they can include the right people. 
+- Well-facilitated so they can maintain energy and focus.
+
+In general, there are two broad categories of meetings:
+1. **Informational.** To gather or disseminate information. These can be attended by a large number of people.
+2. **Decision-making.** These should be attended by the fewest possible people. Where possible, all stakeholders should be invited to these meetings. Failing to invite people can be offensive and can lead to decisions being made that are not supported, and are thus a waste of time.
+
+In pandacracy there are two types of decision-making meeting:
+1. **Tactical meetings.** These help answer the question: how do we achieve our mandate?
+2. **Governance meetings.** These help answer the question: what should our mandate be and who has authority in various areas?
+
+#### Presentations
+
+
+
+### Email
+
+Written communication is an art.
+
+### Git
+
+You need to learn GitHub, even if you aren't planning on being a software developer. Tunapanda Institute is committed to creating open source tools and open 
 
 ## Attitudes
 
