@@ -6,7 +6,7 @@ A trainee is someone with the desire to develop themselves by learning tech, des
 
 
 
-What are open source tools and OERS?
+What are open source tools and OERs?
 
 History of various technologies:
 - Communications (writing, papyrus, printing, telephone, internet)
