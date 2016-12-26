@@ -104,6 +104,9 @@ Meetings need to be:
 - Well-organized so that they can include the right people and allow them to prepare. 
 - Well-facilitated so they can maintain energy and focus.
 
+Pro skill:
+- [Graphic facilitation](http://www.loosetooth.com/Viscom/intro.htm).
+
 ##### Show up physically and mentally
 
 > “Do stuff. be clenched, curious. Not waiting for inspiration's shove or society's kiss on your forehead. Pay attention. It's all about paying attention. attention is vitality. It connects you with others. It makes you eager. stay eager.”   
