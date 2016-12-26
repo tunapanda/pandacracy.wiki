@@ -10,7 +10,7 @@
 
 ## Knowledge
 
-### Personal organization
+### Personal organization: knowledge storage and accessibility
 
 You need to know how to organize your work so that you can become an effective professional. The more abilities you develop, the more valuable your time will becomes -- so start immediately learning to save seconds and minutes through your personal organization system. To organize your work, you have to first organize the information in the world around you. This includes the tabs and favorites in your browser (we currently default to Chrome), the notes you take during the day, lesson plans, and more. 
 
