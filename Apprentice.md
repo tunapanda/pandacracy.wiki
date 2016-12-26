@@ -39,7 +39,10 @@ Simplenote has great UX/UI design and:
 - Makes sorting easy with tags.
 - Allows you to backup your notes to Dropbox and thus access them from other apps/computers.
 
-Try Simplenote out to keep your knowledge organized! To help you remember your written notes, get in the habit of digitizing yesterday's notes at the beginning of each day. Or maybe end your day by digitizing today's notes. Try out different systems and see what works best for you.
+Try Simplenote out to keep your knowledge organized! Study [this beginner's guide](https://www.youtube.com/watch?v=uKPTgk2lkVE) to get going quickly. 
+
+Pro skill:
+- To help you remember your handwritten notes, get in the habit of digitizing yesterday's notes at the beginning of each day in Simplenote (on your laptop or smartphone). Or maybe end your day by digitizing today's notes. Try out different systems and see what works best for you.
 
 #### Tagging system
 
