@@ -25,7 +25,7 @@ This guide is an overview of the foundational knowledge, skills, and attitudes y
 
 ### Personal organization: knowledge storage and accessibility
 
-You need to know how to organize your work so that you can become an effective professional. The more abilities you develop, the more valuable your time will becomes -- so start immediately learning to save seconds and minutes through your personal organization system. To organize your work, you have to first organize the information in the world around you. This includes the tabs and favorites in your browser (we currently default to Chrome or Chromium), the notes you take during the day, lesson plans, and more. 
+You need to know how to organize your work so that you can become an effective professional. The more abilities you develop, the more valuable your time will becomes -- so start immediately learning to save seconds and minutes through your personal organization system. To organize your work, you have to first organize the information in the world around you. This includes the tabs and favorites in your browser (we cuemerrrently default to Chrome or Chromium), the notes you take during the day, lesson plans, and more. 
 
 "[Getting Things Done: The Art of Stress-Free Productivity](https://www.amazon.com/dp/B00KWG9M2E/ref=dp-kindle-redirect?_encoding=UTF8&btkr=1)" (aka GTD) is a well-known book by David Allen. There's a [book summary and pdf](https://paulminors.com/getting-things-done-book-summary-pdf/) available and a [15-minute guide](https://hamberg.no/gtd/) as well.
 
@@ -73,7 +73,7 @@ ADDIE Model
 
 Much of the work we undertake would have been impossible, or foolish, in bygone eras. Core to understanding why accomplishing our mission is possible is a basic understanding of complex systems and the concept of emergence. 
 
-<iframe frameborder="0" src="http://www.radiolab.org/widgets/ondemand_player/#file=http%3A%2F%2Fwww.radiolab.org%2Faudio%2Fxspf%2F91500%2F;containerClass=radiolab" width="100%" height="54"></iframe>
+A good place to start is [Radiolab's podcast on Emergence](http://www.radiolab.org/story/91500-emergence/), followed by severel related podcasts (links below on the same page). People in your life will tell you that many things you try to do are going to be impossible, and they'll use mechanistic arguments (which don't take into account complexity/emergence) to convince you not to try. Understanding complexity will help you maintain the strength to attempt the impossible.
 
 ### Shortcuts, shortcuts, shortcuts
 
