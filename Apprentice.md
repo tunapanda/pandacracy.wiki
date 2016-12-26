@@ -80,7 +80,7 @@ Being present for other people is an important gift to give.
 In general, there are two broad categories of meeting:  
 
 1.  **Informational.** To gather or disseminate information. These can be attended by a large number of people.  
-2.  **Decision-making.** These should be attended by the fewest possible people. Lower numbers of attendees mean that decisions can be made faster and fewer people will be bored. ***Bored-looking/acting people kill the energy of rooms. Try to never look bored, even if you are bored. It signals unprofessionalism.*** Where possible, all stakeholders should be invited to these meetings. Failing to invite people can be offensive and can lead to decisions being made that are not supported, and are thus a waste of time.  
+2.  **Decision-making.** These should be attended by the fewest possible people. A lower number of attendees means that decisions can be made faster and fewer people will be bored. ***Bored-looking/acting people kill the energy of rooms. Try to never look bored, even if you are bored. It signals unprofessionalism.*** Where possible, all stakeholders should be invited to these meetings. Failing to invite people can be offensive and can lead to decisions being made that are not supported, and are thus a waste of time.  
 
 In pandacracy, there are two types of decision-making meeting:
 
