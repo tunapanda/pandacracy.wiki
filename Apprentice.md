@@ -163,9 +163,13 @@ Once a decision has been made, team members should support the decision as much 
 
 In such a case, it is the team member's responsibility to call out the decision as soon as possible.
 
+#### Feedback
+
+Giving and receiving feedback encourages fast growth and an honest look at oneself. Feedback is vital for both your own learning and the organization's development.
+
 #### Presentations
 
-Presentation-giving is an important skill. Good presenters are able to spread information and convince people of ideas.
+Presentation-giving is an important skill. Good presenters are able to spread information and convince people of ideas. You practiced these skills many times as a trainee.
 
 #### Liberating structures
 
