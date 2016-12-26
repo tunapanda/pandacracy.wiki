@@ -60,6 +60,23 @@ Because so many people around the world are constrained to use less powerful har
 
 Our preferred collection of tools is still improving and we welcome any recommendations!
 
+### Reading and writing skills
+
+No matter how good (or bad) you think you are at writing, there is room to get better. The way to do it is to **consciously** read and write. Try to find a writing mentor, and challenge yourself to read. 
+
+Pro skills:
+- Read to other people, such as children or your friends.
+
+Further learning:
+- There is a very good [2016 Econtalk podcast](http://www.econtalk.org/archives/2016/11/doug_lemov_on_r.html) on reading. If you enjoy that one, note that Russ links to other podcasts on the same topic to explore further.
+
+#### Reading levels
+As you start to become more conscious of your reading and writing, bear in mind that there are different levels of reading. You should read things that challenge you a little bit but won't leave you frustrated. Reading is about acquiring knowledge but **also about developing your imagination and your mind's creative abilities**. If you are just frustrated, you won't develop those abilities.
+
+- The **Lexile framework for reading** looks at the difficulty of books, articles, etc based on the difficulty of words and sentence complexity (it doesn't look at the themes of the material). You can look up materials at different Lexile levels on [the Lexile website](https://lexile.com/).
+- There are various **readability formulas** to figure out how difficult your writing is for others to understand. The **Flesch-Kincaid readability tests** is probably the most well-known, and can be tested (along with various other algorithms) using [readability-score.com](https://readability-score.com/) or the [readability consensus calculator](https://raventools.com/blog/ultimate-list-of-online-content-readability-tests/). Check them out, and use them often!
+- Someone's made a useful [overview of various readability tests and some additional tools](https://raventools.com/blog/ultimate-list-of-online-content-readability-tests/). 
+
 ### Interpersonal skills
 
 #### Meetings
