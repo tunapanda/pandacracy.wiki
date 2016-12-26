@@ -9,15 +9,23 @@
 # Apprentice training: knowledge, skills, attitudes
 
 As an apprentice, you will be focusing on a few primary areas:
-- Developing your abilities as a teacher/trainer/coach. Every leader, manager, and parent is also a teacher -- these skills will serve you well in life.
-- Developing your soft skills and hard-core professionalism.
-- Developing hard, marketable skills in a specific area (computer programming, design, entrepreneurship, wireless networking, etc).
+
+1. Developing your **abilities as a teacher/trainer/coach**. Every leader, manager, and parent is also a teacher -- these skills will serve you well in life.
+2. Developing your **soft skills and hard-core professionalism**.
+3. Developing **marketable hard skills** in a specific area (computer programming, design, entrepreneurship, wireless networking, etc).
+
+In order to achieve these, you will need to work on:
+- Gaining **knowledge**.
+- Acquiring and improving your **skills**.
+- Consciously developing various **attitudes**.
+
+This guide is an overview of the foundational knowledge, skills, and attitudes you need to acquire. It does not get into the specific hard skills (#3 above) for the various hard skills -- you will learn about those elsewhere, such as through advanced tracks, workshops, and [swagpaths on our Swag system](swag.tunapanda.org).
 
 ## Knowledge
 
 ### Personal organization: knowledge storage and accessibility
 
-You need to know how to organize your work so that you can become an effective professional. The more abilities you develop, the more valuable your time will becomes -- so start immediately learning to save seconds and minutes through your personal organization system. To organize your work, you have to first organize the information in the world around you. This includes the tabs and favorites in your browser (we currently default to Chrome), the notes you take during the day, lesson plans, and more. 
+You need to know how to organize your work so that you can become an effective professional. The more abilities you develop, the more valuable your time will becomes -- so start immediately learning to save seconds and minutes through your personal organization system. To organize your work, you have to first organize the information in the world around you. This includes the tabs and favorites in your browser (we currently default to Chrome or Chromium), the notes you take during the day, lesson plans, and more. 
 
 "[Getting Things Done: The Art of Stress-Free Productivity](https://www.amazon.com/dp/B00KWG9M2E/ref=dp-kindle-redirect?_encoding=UTF8&btkr=1)" (aka GTD) is a well-known book by David Allen. There's a [book summary and pdf](https://paulminors.com/getting-things-done-book-summary-pdf/) available and a [15-minute guide](https://hamberg.no/gtd/) as well.
 
