@@ -106,6 +106,24 @@ As you start to become more conscious of your reading and writing, bear in mind 
 - There are various **readability formulas** to figure out how difficult your writing is for others to understand. The **Flesch-Kincaid readability tests** is probably the most well-known, and can be tested (along with various other algorithms) using [readability-score.com](https://readability-score.com/) or the [readability consensus calculator](https://raventools.com/blog/ultimate-list-of-online-content-readability-tests/). Check them out, and use them often!
 - Someone's made a useful [overview of various readability tests and some additional tools](https://raventools.com/blog/ultimate-list-of-online-content-readability-tests/). 
 
+### Email
+
+Written communication is an art. 
+
+#### Web applications and clients
+
+As an organization, we use Gmail for our communication and use Google Drive for organizing and sharing documents. You can use the Gmail or Inbox apps for Android/iOS -- they are different, you should try them both and see which you like.
+
+In our context, we often experience internet issues. Don't let that become an excuse. Enable gmail offline using [these steps](http://www.makeuseof.com/tag/7-simple-steps-gmail-desktop-email-client/), 
+
+Another option is to use an email client, such as Mozilla's [Thunderbird](https://www.mozilla.org/en-US/thunderbird/). Check out [this review of some clients](https://www.linux.com/learn/gmail-friendly-email-clients-available-linux%20) 
+
+#### "Inbox Zero"
+
+#### Boomerang
+
+#### Grammarly
+
 ### Interpersonal skills
 
 #### Meetings
@@ -152,6 +170,10 @@ Pro skill:
 
 Secretaries ensure that everyone is invited in a timely manner and that good notes are kept for future use and to help those who couldn't make it. The secretary should also make lists of next actions and keep track of any KPIs or OKRs that the group maintains.
 
+##### Outside representative
+
+It is a good idea to have someone in the meeting responsible for thinking, "What other individuals or groups would benefit from this information? What outside/organizational barriers might exist that would limit the possibility of these decisions coming to fruition, and how can I be proactive about communicating with the right people and removing barriers?"
+
 ##### Meeting leader
 
 The meeting leader is there to listen and, ultimately, make decisions that take into account everyone's voice. This sometimes means making unpopular decisions. A leader needs to know when to go with popular opinion and when to use her/his experience and perspective to make unpopular (but wise) decisions.
@@ -189,16 +211,6 @@ Marla Gibbs
 #### Lesson planning theory
 
 #### Swagpath creation
-
-### Email
-
-Written communication is an art.
-
-#### "Inbox Zero"
-
-#### Boomerang
-
-#### Grammarly
 
 ### Git
 
