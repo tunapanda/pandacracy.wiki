@@ -110,21 +110,58 @@ As you start to become more conscious of your reading and writing, bear in mind 
 
 Written communication is an art. 
 
+When you are dealing with someone who is busier than you and/or has more responsibility than you, please try extra hard to respond to their emails within a matter of hours. Even writing a quick, "Thanks, I've got it and will get back to you soon!" message can alleviate some stress and communicate care and professionalism. Being prompt in communication is especially important for clients. Consider the mantra: ***If I communicated nothing, nothing happened.*** Let people know when you finish tasks, don't expect that they'll check.
+
+In order to respond to emails within a matter of hours, you need to be checking regularly. It's normally advisable to avoid [push notifications](https://www.urbanairship.com/push-notifications-explained) on your phone since they can distract you needlessly at many points throughout the day -- however, if you aren't in the habit of checking email, you might need to enable push notifications until it becomes second-nature to check your inbox.
+
 #### Web applications and clients
 
 As an organization, we use Gmail for our communication and use Google Drive for organizing and sharing documents. You can use the Gmail or Inbox apps for Android/iOS -- they are different, you should try them both and see which you like.
 
-In our context, we often experience internet issues. Don't let that become an excuse. Enable gmail offline using [these steps](http://www.makeuseof.com/tag/7-simple-steps-gmail-desktop-email-client/), 
+In our context, we often experience internet issues. Don't let that become an excuse. Remember:
 
-Another option is to use an email client, such as Mozilla's [Thunderbird](https://www.mozilla.org/en-US/thunderbird/). Check out [this review of some clients](https://www.linux.com/learn/gmail-friendly-email-clients-available-linux%20) 
+> "Ninety-nine percent of the failures come from people who have the habit of making excuses."
+> George Washington-Carver, American scientist and inventor (born into slavery)
+
+Enable Gmail offline using [these steps](http://www.makeuseof.com/tag/7-simple-steps-gmail-desktop-email-client/) and [here are instructions for adding a Chrome plugin](https://support.google.com/mail/answer/1306849?hl=en). You can visit [chrome://apps/](chrome://apps/) for a shortcut.
+
+Another option is to use an offline email client, such as Mozilla's [Thunderbird](https://www.mozilla.org/en-US/thunderbird/). Check out [this review of some clients](https://www.linux.com/learn/gmail-friendly-email-clients-available-linux%20) that are available on Linux.
+
+Becoming a Gmail power user is one of the most important things you can do early on in your career. Yes, new tools for communication will emerge and the times will change. But the habits you develop managing your digital communications will stick with you forever. Check out [13 quick tricks and extensions to become a Gmail power user](http://www.makeuseof.com/tag/13-quick-tricks-and-extensions-to-become-a-gmail-power-user/) and then visit [36 Gmail tips that will help you conquer email](http://www.pcmag.com/slideshow/story/324107/36-gmail-tips-that-will-help-you-conquer-email). Bonus: [10 Gmail tips for power users](http://lifehacker.com/top-10-gmail-tips-for-power-users-1787627908).
+
+Do you really want to learn these quickly? Then create a swagpath or find someone else to teach them to.
+
+Pro skill:
+- Apply a GTD workflow to your inbox using [this method](http://lifehacker.com/this-gtd-workflow-is-how-i-finally-got-my-email-inbox-u-1505884967).
 
 #### "Inbox Zero"
 
+Inbox Zero is a state unlike any other. It's when your inbox is completely empty. In Gmail, you don't need to delete emails, you can just [archive](https://support.google.com/mail/answer/6576?co=GENIE.Platform%3DDesktop&hl=en) them so that you can refer to or search for them later. If [keyboard shortcuts](https://support.google.com/mail/answer/6594) are enabled, you can just push `e` to archive a message.
+
+#### Multiple inboxes
+
+Google Labs has a feature called multiple inboxes. [Here's a tutorial](http://www.pcworld.com/article/3081525/software-productivity/how-to-organize-your-gmail-using-mulitple-inboxes.html) on how to set it up.
+
+This is how I (Jay) organize my inboxes:
+- Top panel: "is:starred" -- these are items that I've seen and need to think about, or am awaiting some other action before I can process them. I try to keep less than 10 starred items at any given time.
+- Next panel: "in:drafts" -- these are emails I've started writing and couldn't finish or got distracted from. I try to keep less than 5 drafts at any given time.
+- Final panel: my inbox. The goal is Inbox Zero (see above).
+
 #### Boomerang
+
+[Boomerang for Gmail](http://www.boomeranggmail.com/) is a great plugin (and Android app) to send items back to your inbox at a later date. You can even choose to send if nobody's replied after a certain time period. 
+
+Even when you are working with top-class professionals, sometimes emails slip through the cracks. This happens much more frequently when working wth people new to the journey of becomming professionals. Boomerang can help minimize the damage when people forget to reply (or ignore your messages thinking you'll just forget).
+
+There's a tutorial video on the site, check it out.
 
 #### Grammarly
 
+We all make grammar mistakes. In today's world, it's possible to leverage artificial intelligence (AI) and machine learning (ML) to help minimize our mistakes using [Grammarly](https://app.grammarly.com/). Using Grammarly's Chrome plugin you can write much better emails, get corrections on other websites, and even get weekly data about your writing.
+
 ### Interpersonal skills
+
+There are different rules and norms for how to interact with people in different settings and from different cultures. In general, the rules can be boiled down to: pay attention to others, show empathy, and respect people's time by being as productive and organized as possible. These are all skills that can be developed. 
 
 #### Meetings
 
