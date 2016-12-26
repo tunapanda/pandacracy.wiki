@@ -121,7 +121,7 @@ To learn, you could:
 
 #### Issues
 
-GitHub Issues is a great way of tracking to-dos. Like most systems, however, it only works if people work it. (Or, as a Tunapanda-favorite Maya Angelou quote goes: "Nothing will work unless you do.")
+GitHub Issues is a great way of tracking to-dos. Like most systems, however, it only works if people work it. Or, as a Tunapanda-favorite Maya Angelou quote goes: "Nothing will work unless you do." :)
 
 ## Attitudes
 
