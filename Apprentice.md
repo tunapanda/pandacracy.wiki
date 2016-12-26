@@ -243,3 +243,8 @@ An important job of a coach, trainer, parent, or leader is to create the environ
 On a deeper level: when you think that someone sucks, it usually implies a personal insecurity. ***Even if someone does suck, you don't have to think it.*** Thinking it is a choice you make, and it hurts you, the other person, and the learning environment.
 
 So practice, practice, practice having a growth mindset about other people and helping them develop their own growth mindset!
+
+
+## Summary?
+
+[More on KSA](http://alphachimp.com/weblog-1/skill-knowledge-attitude)
