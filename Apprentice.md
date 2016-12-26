@@ -1,7 +1,7 @@
 # What is an Apprentice?
 
 ## In pandacracy
-e
+
 ## Historically
 
 ## Globally
@@ -93,7 +93,7 @@ Presentation-giving is an important skill. Good presenters are able to spread in
 
 ### Teaching skills
 
-> I truly believe that everything that we do and everyone that we meet is put in our path for a purpose. There are no accidents; we're all teachers - if we're willing to pay attention to the lessons we learn, trust our positive instincts and not be afraid to take risks or wait for some miracle to come knocking at our door. 
+> I truly believe that everything that we do and everyone that we meet is put in our path for a purpose. There are no accidents; we're all teachers - if we're willing to pay attention to the lessons we learn, trust our positive instincts and not be afraid to take risks or wait for some miracle to come knocking at our door.   
 Marla Gibbs
 
 #### Being a coach
