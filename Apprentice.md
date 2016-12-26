@@ -15,9 +15,9 @@ As an apprentice, you will be focusing on a few primary areas:
 3. Developing **marketable hard skills** in a specific area (computer programming, design, entrepreneurship, wireless networking, etc).
 
 In order to achieve these, you will need to work on:
-- Gaining **knowledge**. This it the theoretical or practical understanding of a subject. Here we're talking about the basic vocabulary, theories, information, facts, figures, descriptions, etc.
+- Gaining **knowledge**. Knowledge is the theoretical or practical understanding of a subject. Here we're talking about the basic vocabulary, theories, information, facts, figures, descriptions, etc.
 - Acquiring and improving your **skills**. Skills can be acquired through training or "learning by doing" and need to be honed through practice. We talk about hard skills like graphic design, coding, and business modeling. We also talk about core professional skills like goal setting, time management, reasoning, communication, interpersonal, teamwork, etc.
-- Consciously developing various **attitudes**. Pandacracy values attitudes around growth mindset, self-motivation, problem solving, ownership of one's work, sharing, gratitude, commitment, and more. Through working a pandacratic system, you can also develop important core attitudes like self-confidence, integrity, honesty, optimism, cooperation, and more.
+- Consciously developing various **attitudes**. Pandacracy is designed to support attitudes like growth mindset, self-motivation, problem solving, ownership of one's work, sharing, gratitude, commitment, and more. Through working a pandacratic system, you can also develop important core attitudes like self-confidence, integrity, honesty, optimism, cooperation, and more.
 
 This guide is an overview of the foundational knowledge, skills, and attitudes you need to acquire. It does not get into the specific hard skills (#3 above) for the various hard skills -- you will learn about those elsewhere, such as through advanced tracks, workshops, and [swagpaths on our Swag system](swag.tunapanda.org).
 
