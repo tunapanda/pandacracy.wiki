@@ -54,7 +54,7 @@ We recommend creating a tagging system that you can use across various parts of 
 
 We try, wherever possible, to use **open source software (FOSS)** and **open educational resources (OERs)** to minimize barriers to the widespread adoption of pandacracy. However, in some cases, the proprietary options (e.g. Gmail) are just so much easier to use and so much better developed that we use them... for now...
 
-We also default to **cross-platform tools** that will run on Android, Linux, Windows, iOS, OSX, etc.
+We also default to **cross-platform tools** that run on Android, Linux, Windows, iOS, OSX, etc.
 
 Because so many people around the world are constrained to use less powerful hardware and software, we also default to **lightweight tools** that are designed for offline use.
 
