@@ -45,7 +45,7 @@ Try Simplenote out to keep your knowledge organized! To help you remember your w
 
 Having a complex organizational system of folders is difficult to manage. Often, people will spend hours or days creating complex organizational systems and then find them too unwieldy to use.
 
-We recommend creating a tagging system that you can use across various parts of your life and across various software tools. You should be able to use the same systems to tag in Simplenote, [label in Gmail](https://support.google.com/inbox/answer/6067566?hl=en), or something like [Tagspaces](http://www.makeuseof.com/tag/tag-youre-manage-files-linux-tagspaces/) for files.
+We recommend creating a tagging system that you can use across various parts of your life and across various software tools. You should be able to use the same systems to tag in Simplenote, [label conversations in Gmail](https://support.google.com/inbox/answer/6067566?hl=en), or tag files with [Tagspaces](http://www.makeuseof.com/tag/tag-youre-manage-files-linux-tagspaces/) on Linux/Windows.
 
 ## Skills & tools
 
