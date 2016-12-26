@@ -104,19 +104,6 @@ Meetings need to be:
 - Well-organized so that they can include the right people and allow them to prepare. 
 - Well-facilitated so they can maintain energy and focus.
 
-Pro skill:
-- [Graphic facilitation](http://www.loosetooth.com/Viscom/intro.htm).
-
-##### Show up physically and mentally
-
-> “Do stuff. be clenched, curious. Not waiting for inspiration's shove or society's kiss on your forehead. Pay attention. It's all about paying attention. attention is vitality. It connects you with others. It makes you eager. stay eager.”   
-Susan Sontag
-
-“To pay attention, this is our endless and proper work.” 
-― Mary Oliver
-
-Being present for other people is an important gift to give. 
-
 ##### Types of meeting
 
 In general, there are two broad categories of meeting:  
@@ -128,6 +115,41 @@ In pandacracy, there are two types of decision-making meeting:
 
 1. **Tactical meetings.** These help answer the question: how do we achieve our mandate?  
 2. **Governance meetings.** These help answer the question: what should our mandate be and who has authority in various areas?  
+
+#### Meeting roles
+
+##### Meeting attendees
+
+Your job is, most importantly, to **show up physically and mentally**.
+
+> “Do stuff. be clenched, curious. Not waiting for inspiration's shove or society's kiss on your forehead. Pay attention. It's all about paying attention. attention is vitality. It connects you with others. It makes you eager. stay eager.”   
+Susan Sontag
+
+Being present for other people is an important gift to give. 
+
+Once you've shown up be sure to take notes, ask the right questions, have fun, crack jokes (without being disrespectful to others), and generally leave people feeling better than when they left. Some meetings can include productive arguments, different opinions, and even shouting -- as long as people remember that the argument is about the work, not the people there.
+
+##### Meeting facilitator
+
+The role of the facilitator is to keep meetings fun and productive while ensuring that as many voices as possible are heard.
+
+Pro skill:
+- [Graphic facilitation](http://www.loosetooth.com/Viscom/intro.htm).
+
+##### Meeting secretary
+
+Secretaries ensure that everyone is invited in a timely manner and that good notes are kept for future use and to help those who couldn't make it. The secretary should also make lists of next actions and keep track of any KPIs or OKRs that the group maintains.
+
+##### Meeting leader
+
+The meeting leader is there to listen and, ultimately, make decisions that take into account everyone's voice. This sometimes means making unpopular decisions. A leader needs to know when to go with popular opinion and when to use her/his experience and perspective to make unpopular (but wise) decisions.
+
+Once a decision has been made, team members should support the decision as much as possible, UNLESS:
+- The decision puts people into physical danger.
+- The decision is clearly against the best interests of the team/organization.
+- The decision is fraudulent or breaks laws.
+
+In such a case, it is the team member's responsibility to call out the decision as soon as possible.
 
 #### Presentations
 
