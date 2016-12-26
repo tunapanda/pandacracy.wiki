@@ -6,7 +6,12 @@
 
 ## Globally
 
-# Apprentice training
+# Apprentice training: knowledge, skills, attitudes
+
+As an apprentice, you will be focusing on a few primary areas:
+- Developing your abilities as a teacher/trainer/coach. Every leader, manager, and parent is also a teacher -- these skills will serve you well in life.
+- Developing your soft skills and hard-core professionalism.
+- Developing hard skills in a specific area (computer programming, design, 
 
 ## Knowledge
 
@@ -49,6 +54,11 @@ Pro skill:
 Having a complex organizational system of folders is difficult to manage. Often, people will spend hours or days creating complex organizational systems and then find them too unwieldy to use.
 
 We recommend creating a tagging system that you can use across various parts of your life and across various software tools. You should be able to use the same systems to tag in Simplenote, [label conversations in Gmail](https://support.google.com/inbox/answer/6067566?hl=en), or tag files with [Tagspaces](http://www.makeuseof.com/tag/tag-youre-manage-files-linux-tagspaces/) on Linux/Windows.
+
+### Theory of imparting knowledge
+
+Bloom's
+KSA
 
 ## Skills & tools
 
@@ -122,6 +132,9 @@ Marla Gibbs
 
 #### Being a trainer
 
+#### Lesson planning theory
+
+#### Swagpath creation
 
 ### Email
 
