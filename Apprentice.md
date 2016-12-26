@@ -69,6 +69,16 @@ We recommend creating a tagging system that you can use across various parts of 
 [Learning: Knowledge, Skills, and Attitudes](http://www.nwlink.com/~donclark/learning/ska.html).
 ADDIE Model
 
+### Complexity and emergence
+
+Much of the work we undertake would have been impossible, or foolish, in bygone eras. Core to understanding why accomplishing our mission is possible is a basic understanding of complex systems and the concept of emergence. 
+
+<iframe frameborder="0" src="http://www.radiolab.org/widgets/ondemand_player/#file=http%3A%2F%2Fwww.radiolab.org%2Faudio%2Fxspf%2F91500%2F;containerClass=radiolab" width="100%" height="54"></iframe>
+
+### Shortcuts, shortcuts, shortcuts
+
+For most of the software tools in your life, there exist shortcuts that can shave time from your work. Learn these early and practice them often. Saving a second or two here and there might not seem important now, but the more skills you acquire, the more valuable your time will be, and thus each second becomes more important.
+
 ## Skills & tools
 
 We try, wherever possible, to use **open source software (FOSS)** and **open educational resources (OERs)** to minimize barriers to the widespread adoption of pandacracy. However, in some cases, the proprietary options (e.g. Gmail) are just so much easier to use and so much better developed that we use them... for now...
@@ -127,7 +137,9 @@ Susan Sontag
 
 Being present for other people is an important gift to give. 
 
-Once you've shown up be sure to take notes, ask the right questions, have fun, crack jokes (without being disrespectful to others), and generally leave people feeling better than when they left. Some meetings can include productive arguments, different opinions, and even shouting -- as long as people remember that the argument is about the work, not the people there.
+Once you've shown up be sure to take notes, ask the right questions, have fun, crack jokes (without being disrespectful to others), and generally leave people feeling better than when they arrived. Some meetings can include productive arguments, different opinions, and even shouting -- as long as people remember that the argument is about the work, not the people there.
+
+[TODO Insert: quotes from Creativity Inc about Pixar meetings]
 
 ##### Meeting facilitator
 
@@ -156,6 +168,10 @@ In such a case, it is the team member's responsibility to call out the decision 
 Presentation-giving is an important skill. Good presenters are able to spread information and convince people of ideas.
 
 #### Liberating structures
+
+In the peer-to-peer era we don't just want information lectured at us from a single person. We want to actively participate as much as possible and engage ourselves fully. The collection of [Liberating Structures](http://www.liberatingstructures.com/) were designed for this purpose.
+
+The most basic one to start with is the [1-2-4-All](http://www.liberatingstructures.com/1-1-2-4-all/), which has proven quite popular at Tunapanda Institute Kibera. Visit the [LS Menu](http://www.liberatingstructures.com/ls/) to find instructions for many others as well as other video and audio resources.
 
 ### Teaching skills
 
