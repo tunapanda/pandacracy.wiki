@@ -11,7 +11,7 @@
 As an apprentice, you will be focusing on a few primary areas:
 - Developing your abilities as a teacher/trainer/coach. Every leader, manager, and parent is also a teacher -- these skills will serve you well in life.
 - Developing your soft skills and hard-core professionalism.
-- Developing hard skills in a specific area (computer programming, design, 
+- Developing hard, marketable skills in a specific area (computer programming, design, entrepreneurship, wireless networking, etc).
 
 ## Knowledge
 
@@ -57,8 +57,8 @@ We recommend creating a tagging system that you can use across various parts of 
 
 ### Theory of imparting knowledge
 
-Bloom's
-KSA
+[Bloom's Taxonomy](http://www.wa.gov/esd/training/toolbox/tg_bloom.htm).
+[Learning: Knowledge, Skills, and Attitudes](http://www.nwlink.com/~donclark/learning/ska.html).
 
 ## Skills & tools
 
