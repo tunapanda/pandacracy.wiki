@@ -67,8 +67,8 @@ Meetings need to be:
 
 ##### Show up physically and mentally
 
-“Do stuff. be clenched, curious. Not waiting for inspiration's shove or society's kiss on your forehead. Pay attention. It's all about paying attention. attention is vitality. It connects you with others. It makes you eager. stay eager.” 
-― Susan Sontag
+> “Do stuff. be clenched, curious. Not waiting for inspiration's shove or society's kiss on your forehead. Pay attention. It's all about paying attention. attention is vitality. It connects you with others. It makes you eager. stay eager.”   
+Susan Sontag
 
 “To pay attention, this is our endless and proper work.” 
 ― Mary Oliver
@@ -93,7 +93,7 @@ Presentation-giving is an important skill. Good presenters are able to spread in
 
 ### Teaching skills
 
-> I truly believe that everything that we do and everyone that we meet is put in our path for a purpose. There are no accidents; we're all teachers - if we're willing to pay attention to the lessons we learn, trust our positive instincts and not be afraid to take risks or wait for some miracle to come knocking at our door.   
+> "I truly believe that everything that we do and everyone that we meet is put in our path for a purpose. There are no accidents; we're all teachers - if we're willing to pay attention to the lessons we learn, trust our positive instincts and not be afraid to take risks or wait for some miracle to come knocking at our door."   
 Marla Gibbs
 
 #### Being a coach
