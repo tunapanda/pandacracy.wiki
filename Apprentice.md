@@ -1,7 +1,7 @@
 # What is an Apprentice?
 
 ## In pandacracy
-
+e
 ## Historically
 
 ## Globally
@@ -105,9 +105,15 @@ Marla Gibbs
 
 Written communication is an art.
 
+#### "Inbox Zero"
+
+#### Boomerang
+
+#### Grammarly
+
 ### Git
 
-You need to learn GitHub, even if you aren't planning on being a software developer.
+You need to learn the basics of GitHub, even if you aren't planning on being a software developer. We organize various projects with GitHub Issues, and many of our projects are multidisciplinary and involve software engineers -- so you need to be able to follow their work and sometimes help communicate the work to others, even if you're not building software.
 
 #### Markdown
 
@@ -122,6 +128,8 @@ To learn, you could:
 #### Issues
 
 GitHub Issues is a great way of tracking to-dos. Like most systems, however, it only works if people work it. Or, as a Tunapanda-favorite Maya Angelou quote goes: "Nothing will work unless you do." :)
+
+Check out the [GitHub Guide for Issues](https://guides.github.com/features/issues/).
 
 ## Attitudes
 
