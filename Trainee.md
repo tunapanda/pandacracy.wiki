@@ -32,10 +32,14 @@ Core areas:
 - Professionalism skills.
 - Teamwork skills.
 
-Hard skills:
+Primary hard skill areas:
 - Technology skills.
 - Design skills.
 - Business skills. 
+
+Supporting skill areas:
+- Mine, body, planet skills
+- Logic & universe skills
 
 ## Attitudes
 
