@@ -10,9 +10,13 @@
 
 ## Knowledge
 
-### Getting Things Done
+### Personal organization
 
-You need to know how to organize your work. To organize your work, you have to first organize the information in the world around you. This includes the tabs and favorites in your browser (we currently default to Chrome).
+You need to know how to organize your work so that you can become an effective professional. The more abilities you develop, the more valuable your time will becomes -- so start immediately learning to save seconds and minutes through your personal organization system. To organize your work, you have to first organize the information in the world around you. This includes the tabs and favorites in your browser (we currently default to Chrome), the notes you take during the day, lesson plans, and more. 
+
+"[Getting Things Done: The Art of Stress-Free Productivity](https://www.amazon.com/dp/B00KWG9M2E/ref=dp-kindle-redirect?_encoding=UTF8&btkr=1)" (aka GTD) is a well-known book by David Allen. There's a [book summary and pdf](https://paulminors.com/getting-things-done-book-summary-pdf/) available and a [15-minute guide](https://hamberg.no/gtd/) as well.
+
+While there are many methods for getting organized, we recommend getting started following the GTD method. It derives its methods from solid core principles (such as [Mind Like Water](http://gettingthingsdone.com/newsletters/archive/0909.html)) and will give you a common language to speak with the rest of the team about personal organization.
 
 #### Taking notes
 
@@ -25,17 +29,23 @@ Pro skills:
 
 #### Storing notes digitally
 
-Tunapanda's official FOSS cross-platform note-taking tool is [Simplenote](https://simplenote.com/), created by Automattic (the makers of Wordpress).
+Tunapanda's official FOSS cross-platform note-taking tool is [Simplenote](https://simplenote.com/), created by Automattic -- the makers of Wordpress.
 
 Simplenote has great UX/UI design and:
-- Is easy to learn and cross-platform (including native Linux, Android, iOS, OSX, Windows apps for offline usage and a web version).
+- Is easy to learn and cross-platform -- including native Linux, Android, iOS, OSX, Windows apps for offline usage and a web version.
 - Allows free cloud storage.
 - Makes it easy to share notes with others.
 - Syncs across all your devices.
 - Makes sorting easy with tags.
-- Allows you to backup your notes to Dropbox (and thus access them from other apps).
+- Allows you to backup your notes to Dropbox and thus access them from other apps/computers.
 
-Try it out! To help you remember your written notes, get in the habit of digitizing yesterday's notes at the beginning of each day. Or maybe end your day by digitizing today's notes. Try out different systems and see what works best for you.
+Try Simplenote out to keep your knowledge organized! To help you remember your written notes, get in the habit of digitizing yesterday's notes at the beginning of each day. Or maybe end your day by digitizing today's notes. Try out different systems and see what works best for you.
+
+#### Tagging system
+
+Having a complex organizational system of folders is difficult to manage. Often, people will spend hours or days creating complex organizational systems and then find them too unwieldy to use.
+
+We recommend creating a tagging system that you can use across various parts of your life and across various software tools. You should be able to use the same systems to tag in Simplenote, [label in Gmail](https://support.google.com/inbox/answer/6067566?hl=en), or something like [Tagspaces](http://www.makeuseof.com/tag/tag-youre-manage-files-linux-tagspaces/) for files.
 
 ## Skills & tools
 
@@ -47,13 +57,25 @@ Because so many people around the world are constrained to use less powerful har
 
 Our preferred collection of tools is still improving and we welcome any recommendations!
 
-### In-person
+### Interpersonal skills
 
 #### Meetings
 
 Meetings need to be:
-- Well-organized so that they can include the right people. 
+- Well-organized so that they can include the right people and allow them to prepare. 
 - Well-facilitated so they can maintain energy and focus.
+
+##### Show up physically and mentally
+
+“Do stuff. be clenched, curious. Not waiting for inspiration's shove or society's kiss on your forehead. Pay attention. It's all about paying attention. attention is vitality. It connects you with others. It makes you eager. stay eager.” 
+― Susan Sontag
+
+“To pay attention, this is our endless and proper work.” 
+― Mary Oliver
+
+Being present for other people is an important gift to give. 
+
+##### Types of meeting
 
 In general, there are two broad categories of meeting:  
 1.  **Informational.** To gather or disseminate information. These can be attended by a large number of people.  
@@ -69,6 +91,14 @@ Presentation-giving is an important skill. Good presenters are able to spread in
 
 #### Liberating structures
 
+### Teaching skills
+
+> I truly believe that everything that we do and everyone that we meet is put in our path for a purpose. There are no accidents; we're all teachers - if we're willing to pay attention to the lessons we learn, trust our positive instincts and not be afraid to take risks or wait for some miracle to come knocking at our door. 
+Marla Gibbs
+
+#### Being a coach
+
+#### Being a trainer
 
 
 ### Email
